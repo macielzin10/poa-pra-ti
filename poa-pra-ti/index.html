@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>POA PRA TI — Festas e shows em Porto Alegre</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="index.html" class="marca">POA <span>PRA TI</span></a>
+    <nav aria-label="Navegação principal">
+      <ul class="nav-menu">
+        <li><a href="index.html" class="ativo">Início</a></li>
+        <li><a href="#lista-eventos">Festas e Shows (6)</a></li>
+        <li>
+          <button type="button" id="btn-toggle-login" class="btn-login-nav">
+            Entrar
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Festas e shows que cabem no teu rolê em Porto Alegre</h1>
+    <p>
+      Encontre festas, shows, pagodes, baladas e rolês em Porto Alegre com foco em informações claras de preço,
+      horários e localização.
+    </p>
+    <div class="resumo-perfil" id="status-usuario">
+      Foco em opções gratuitas ou acessíveis • Filtro por preço, data, hora, local e categoria
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- Acesso rápido / Login -->
+    <section id="painel-login" class="painel-login" aria-label="Acesso da conta">
+      <strong>Acesso do usuário</strong>
+      <p style="font-size: 0.88rem; color: #526071; margin-top: 0.2rem;">
+        Salve seus eventos favoritos e mantenha suas preferências no navegador.
+      </p>
+      <form id="form-login" class="form-login-grid">
+        <div class="campo-grupo">
+          <label for="login-usuario">Nome ou e-mail</label>
+          <input type="text" id="login-usuario" placeholder="Ex: francisco@poaprati.com" required>
+        </div>
+        <div class="campo-grupo">
+          <label for="login-senha">Senha</label>
+          <input type="password" id="login-senha" placeholder="••••••••" required>
+        </div>
+        <div class="campo-grupo">
+          <button type="submit" class="btn-primario">Salvar acesso</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Filtros -->
+    <section class="filtros-card" aria-label="Filtrar eventos">
+      <div class="filtros-titulo">Filtrar festas e shows por preço, data, horário, local e categoria</div>
+      <div class="filtros-grid">
+        <div class="campo-grupo">
+          <label for="filtro-preco">Preço</label>
+          <select id="filtro-preco">
+            <option value="todos">Todos os preços</option>
+            <option value="gratuito">Gratuito / Free até 00h</option>
+            <option value="ate-100">Até R$ 100</option>
+            <option value="acima-100">Acima de R$ 100</option>
+          </select>
+        </div>
+
+        <div class="campo-grupo">
+          <label for="filtro-categoria">Categoria</label>
+          <select id="filtro-categoria">
+            <option value="todas">Todas as categorias</option>
+            <option value="musica-shows">Música e Shows</option>
+            <option value="futebol-esporte">Futebol e Esporte</option>
+            <option value="cinema-cultura">Cinema e Cultura</option>
+            <option value="ar-livre">Passeios e Ar Livre</option>
+          </select>
+        </div>
+
+        <div class="campo-grupo">
+          <label for="filtro-data">Data</label>
+          <input type="date" id="filtro-data" min="2026-12-01" max="2027-05-31">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="filtro-hora">Horário a partir de</label>
+          <input type="time" id="filtro-hora">
+        </div>
+
+        <div class="campo-grupo">
+          <label for="filtro-local">Localização / Bairro</label>
+          <input type="text" id="filtro-local" placeholder="Ex: Cidade Baixa, Farroupilha, Floresta...">
+        </div>
+
+        <div class="campo-grupo">
+          <button type="button" id="btn-limpar-filtros" class="btn-limpar">Limpar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grade dos 6 Eventos -->
+    <section aria-labelledby="titulo-eventos">
+      <div class="secao-topo">
+        <h2 id="titulo-eventos">Festas e shows selecionados em Porto Alegre</h2>
+        <span id="contador-eventos" class="contador-resultados">Exibindo 6 eventos</span>
+      </div>
+
+      <div class="eventos-grid" id="lista-eventos">
+
+        <!-- CARD 1: ALL NIGHT LONG - AVILLA B2B FRONTIER -->
+        <article
+          class="evento-card"
+          data-id="evento-1"
+          data-preco="ate-100"
+          data-categoria="musica-shows"
+          data-data="2026-12-05"
+          data-hora="23:00"
+          data-local="Moinhos de Vento Like Club"
+        >
+          <img src="img/avilla.png" alt="ALL NIGHT LONG - AVILLA B2B FRONTIER no Like Club" class="evento-img">
+          <div class="evento-corpo">
+            <div class="badges">
+              <span class="badge badge-pago">2º Lote: R$ 30 (+taxa)</span>
+              <span class="badge badge-categoria">Festa e Eletrônica</span>
+            </div>
+            <h3>ALL NIGHT LONG — AVILLA B2B FRONTIER</h3>
+            <p class="evento-resumo">
+              Set estendido All Night Long com AVILLA e FRONTIER lado a lado do início ao fim no Like Club (+18).
+            </p>
+            <ul class="evento-meta">
+              <li><strong>Data e horário:</strong> 05/12/2026 às 23h até 06/12/2026 às 06h</li>
+              <li><strong>Local:</strong> Like Club – Moinhos de Vento, Porto Alegre - RS</li>
+              <li><strong>Valor:</strong> 2º lote R$ 30,00 (+ R$ 3,99 taxa)</li>
+            </ul>
+            <div class="evento-acoes">
+              <a href="evento1.html" class="btn-primario">Ver detalhes</a>
+              <button type="button" class="btn-favorito" data-fav="evento-1">☆ Favoritar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 2: OPEN HOT - OPEN BAR - ULTIMA EDIT DE 2026 | TABU -->
+        <article
+          class="evento-card"
+          data-id="evento-2"
+          data-preco="ate-100"
+          data-categoria="musica-shows"
+          data-data="2026-12-12"
+          data-hora="23:00"
+          data-local="São João Tabu386"
+        >
+          <img src="img/open.png" alt="OPEN HOT - OPEN BAR - ULTIMA EDIT DE 2026 no Tabu386" class="evento-img">
+          <div class="evento-corpo">
+            <div class="badges">
+              <span class="badge badge-pago">Open Bar: R$ 65 / R$ 85</span>
+              <span class="badge badge-categoria">Festa e Funk</span>
+            </div>
+            <h3>OPEN HOT — OPEN BAR — ÚLTIMA EDIT DE 2026 | TABU</h3>
+            <p class="evento-resumo">
+              Última edição do ano no Tabu386 com open bar até 05h, muito funk, hits, performances e +18.
+            </p>
+            <ul class="evento-meta">
+              <li><strong>Data e horário:</strong> 12/12/2026 às 23h até 13/12/2026 às 06h</li>
+              <li><strong>Local:</strong> Tabu386 – São João, Porto Alegre - RS</li>
+              <li><strong>Valor:</strong> 1º lote Pista R$ 65 (+6,50 taxa) / Mezanino R$ 85 (+8,50 taxa)</li>
+            </ul>
+            <div class="evento-acoes">
+              <a href="evento2.html" class="btn-primario">Ver detalhes</a>
+              <button type="button" class="btn-favorito" data-fav="evento-2">☆ Favoritar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 3: After Teto x Block - RIC -->
+        <article
+          class="evento-card"
+          data-id="evento-3"
+          data-preco="ate-100"
+          data-categoria="musica-shows"
+          data-data="2026-12-13"
+          data-hora="23:30"
+          data-local="Floresta 4º Distrito Block.Office"
+        >
+          <img src="img/teto.png" alt="After Teto x Block - RIC em Porto Alegre" class="evento-img">
+          <div class="evento-corpo">
+            <div class="badges">
+              <span class="badge badge-pago">Lote Promo: R$ 40 (+taxa)</span>
+              <span class="badge badge-categoria">Festa e Rap / Trap</span>
+            </div>
+            <h3>After Teto x Block — RIC</h3>
+            <p class="evento-resumo">
+              After oficial do Rap In Cena no 4º Distrito com Teto, B2Bs, DJs e madrugada até 06h.
+            </p>
+            <ul class="evento-meta">
+              <li><strong>Data e horário:</strong> 13/12/2026 às 23h30 até 14/12/2026 às 06h</li>
+              <li><strong>Local:</strong> Block.Office (Floresta / 4º Distrito), Porto Alegre - RS</li>
+              <li><strong>Valor:</strong> Lote Promocional R$ 40,00 (+ R$ 4,00 taxa)</li>
+            </ul>
+            <div class="evento-acoes">
+              <a href="evento3.html" class="btn-primario">Ver detalhes</a>
+              <button type="button" class="btn-favorito" data-fav="evento-3">☆ Favoritar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 4: PAGODE DO OPINIÃO com Banda Cilada e DJ Barbosa -->
+        <article
+          class="evento-card"
+          data-id="evento-4"
+          data-preco="gratuito"
+          data-categoria="musica-shows"
+          data-data="2026-12-04"
+          data-hora="23:00"
+          data-local="Cidade Baixa Opinião Bar"
+        >
+          <img src="img/pagode.png" alt="PAGODE DO OPINIÃO com Banda Cilada e DJ Barbosa" class="evento-img">
+          <div class="evento-corpo">
+            <div class="badges">
+              <span class="badge badge-gratis">FREE até 00h / R$ 20</span>
+              <span class="badge badge-categoria">Festa e Pagode 90</span>
+            </div>
+            <h3>PAGODE DO OPINIÃO — Banda Cilada e DJ Barbosa</h3>
+            <p class="evento-resumo">
+              Último pagodinho do ano no Opinião com especial Pagode 90, DJ Barbosa, promos e entrada free até 00h (+18).
+            </p>
+            <ul class="evento-meta">
+              <li><strong>Data e horário:</strong> 04/12/2026 (sexta) às 23h</li>
+              <li><strong>Local:</strong> Opinião Bar – Cidade Baixa, Porto Alegre - RS</li>
+              <li><strong>Valor:</strong> Free até 00h (no Sympla) / Antecipado R$ 20 (+ R$ 4 taxa)</li>
+            </ul>
+            <div class="evento-acoes">
+              <a href="evento4.html" class="btn-primario">Ver detalhes</a>
+              <button type="button" class="btn-favorito" data-fav="evento-4">☆ Favoritar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 5: ALEXANDRE PIRES - PAGONEJO BÃO -->
+        <article
+          class="evento-card"
+          data-id="evento-5"
+          data-preco="acima-100"
+          data-categoria="musica-shows"
+          data-data="2026-12-10"
+          data-hora="21:00"
+          data-local="Farroupilha Bom Fim Araújo Vianna"
+        >
+          <img src="img/alexandre-pires.png" alt="ALEXANDRE PIRES - PAGONEJO BÃO no Araújo Vianna" class="evento-img">
+          <div class="evento-corpo">
+            <div class="badges">
+              <span class="badge badge-pago">A partir de R$ 150</span>
+              <span class="badge badge-categoria">Show e Pagonejo</span>
+            </div>
+            <h3>ALEXANDRE PIRES — PAGONEJO BÃO</h3>
+            <p class="evento-resumo">
+              Alexandre Pires retorna ao Auditório Araújo Vianna com o show Pagonejo Bão (classificação 16 anos).
+            </p>
+            <ul class="evento-meta">
+              <li><strong>Data e horário:</strong> 10/12/2026 (quinta) às 21h (abertura às 19h30)</li>
+              <li><strong>Local:</strong> Auditório Araújo Vianna – Farroupilha, Porto Alegre - RS</li>
+              <li><strong>Valor:</strong> Ingressos entre R$ 150,00 e R$ 1.200,00 (meia / solidário)</li>
+            </ul>
+            <div class="evento-acoes">
+              <a href="evento5.html" class="btn-primario">Ver detalhes</a>
+              <button type="button" class="btn-favorito" data-fav="evento-5">☆ Favoritar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- CARD 6: RAÇA NEGRA - 15/05/27 -->
+        <article
+          class="evento-card"
+          data-id="evento-6"
+          data-preco="acima-100"
+          data-categoria="musica-shows"
+          data-data="2027-05-15"
+          data-hora="21:00"
+          data-local="Farroupilha Bom Fim Araújo Vianna"
+        >
+          <img src="img/raca-negra.png" alt="RAÇA NEGRA no Auditório Araújo Vianna" class="evento-img">
+          <div class="evento-corpo">
+            <div class="badges">
+              <span class="badge badge-pago">A partir de R$ 150</span>
+              <span class="badge badge-categoria">Show e Pagode</span>
+            </div>
+            <h3>RAÇA NEGRA — Ao Vivo em Porto Alegre</h3>
+            <p class="evento-resumo">
+              Luiz Carlos e Raça Negra revisitam mais de quatro décadas de clássicos no Auditório Araújo Vianna.
+            </p>
+            <ul class="evento-meta">
+              <li><strong>Data e horário:</strong> 15/05/2027 (sábado) às 21h (abertura às 19h30)</li>
+              <li><strong>Local:</strong> Auditório Araújo Vianna – Farroupilha, Porto Alegre - RS</li>
+              <li><strong>Valor:</strong> Ingressos entre R$ 150,00 e R$ 880,00 (meia / solidário)</li>
+            </ul>
+            <div class="evento-acoes">
+              <a href="evento6.html" class="btn-primario">Ver detalhes</a>
+              <button type="button" class="btn-favorito" data-fav="evento-6">☆ Favoritar</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div id="mensagem-vazia" class="mensagem-vazia">
+        Nenhum evento encontrado com esses filtros. Clique em <strong>Limpar filtros</strong> para ver todas as opções.
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      POA PRA TI — Projeto de Desenvolvedor de Front-End (Davi Alves Toffoli e Eduardo Maciel Mendes Pereira)
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
